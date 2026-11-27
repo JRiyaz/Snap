@@ -234,4 +234,3 @@ final class ScrollReverseManager {
         value == Int64.min ? Int64.max : -value
     }
 }
-

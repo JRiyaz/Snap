@@ -38,7 +38,7 @@ final class AltTabOverlayView: NSVisualEffectView {
         layer?.masksToBounds = true
         layer?.borderWidth = 1
         layer?.borderColor = NSColor.white.withAlphaComponent(0.20).cgColor
-        setAccessibilityLabel("Win Manager App Switcher")
+        setAccessibilityLabel("Snap App Switcher")
     }
     
     private func configureScrollView() {

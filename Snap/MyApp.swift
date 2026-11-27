@@ -25,7 +25,7 @@ struct MyApp: App {
     /// remains legible in both light and dark menu-bar appearances.
     private var statusIcon: NSImage {
         let image = NSImage(named: NSImage.Name("MenuBarIcon"))
-        ?? NSImage(systemSymbolName: "command.square", accessibilityDescription: "Win Manager")
+        ?? NSImage(systemSymbolName: "command.square", accessibilityDescription: "Snap")
         ?? NSImage()
         image.isTemplate = true
         image.size = NSSize(width: 18, height: 12)
@@ -35,7 +35,7 @@ struct MyApp: App {
     var body: some Scene {
         MenuBarExtra {
             Label {
-                Text("Win Manager")
+                Text("Snap")
             } icon: {
                 Image(nsImage: statusIcon)
                     .renderingMode(.template)
@@ -81,7 +81,7 @@ struct MyApp: App {
                 alert.messageText = "Enable Clean Mode?"
                 alert.informativeText = """
                 Keyboard input will be blocked for 60 seconds. Mouse input stays available.
-                You can turn Clean Mode off from the Win Manager menu.
+                You can turn Clean Mode off from the Snap menu.
                 """
                 alert.alertStyle = .warning
                 alert.addButton(withTitle: "Enable for 60 Seconds")
@@ -100,13 +100,13 @@ struct MyApp: App {
                 PermissionsManager.openPrivacySettings()
             }
             
-            Button("Quit Win Manager") {
+            Button("Quit Snap") {
                 NSApplication.shared.terminate(nil)
             }
         } label: {
             Image(nsImage: statusIcon)
                 .renderingMode(.template)
-                .accessibilityLabel("Win Manager")
+                .accessibilityLabel("Snap")
         }
         .menuBarExtraStyle(.menu)
     }

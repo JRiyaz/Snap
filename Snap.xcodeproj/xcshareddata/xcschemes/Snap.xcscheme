@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "000000000000000100000000"
-               BuildableName = "WinManager.app"
-               ReferencedContainer = "container:WinManager.xcodeproj">
+               BuildableName = "Snap.app"
+               ReferencedContainer = "container:Snap.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,8 +45,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "WinManager.app"
-            ReferencedContainer = "container:WinManager.xcodeproj">
+            BuildableName = "Snap.app"
+            ReferencedContainer = "container:Snap.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,8 +61,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "WinManager.app"
-            ReferencedContainer = "container:WinManager.xcodeproj">
+            BuildableName = "Snap.app"
+            ReferencedContainer = "container:Snap.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

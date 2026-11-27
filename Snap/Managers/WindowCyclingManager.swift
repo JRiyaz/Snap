@@ -4,7 +4,7 @@ import os
 
 final class WindowCyclingManager {
     private let logger = Logger(
-        subsystem: Bundle.main.bundleIdentifier ?? "com.riyazjpersonalteam.WinManager",
+        subsystem: Bundle.main.bundleIdentifier ?? "com.riyazjpersonalteam.Snap",
         category: "WindowCycling"
     )
     
