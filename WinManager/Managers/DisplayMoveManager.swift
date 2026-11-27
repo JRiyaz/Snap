@@ -41,9 +41,9 @@ final class DisplayMoveManager {
                 snapAction = .leftHalf
             case 124: // Right Arrow -> Right Half
                 snapAction = .rightHalf
-            case 36, 126: // Return or Up Arrow -> Full Screen (Maximize)
+            case 126: // Up Arrow -> Full Screen (Maximize)
                 snapAction = .fullScreen
-            case 8, 125: // C or Down Arrow -> Default Size (Centered)
+            case 125: // Down Arrow -> Default Size (Centered)
                 snapAction = .defaultSize
             default:
                 snapAction = nil
@@ -57,12 +57,9 @@ final class DisplayMoveManager {
             }
         }
         
-        // MARK: - 2. Display Moving (2-3 keys: ⌃⌘ or ⌥⌘, or legacy 4 keys: ⌃⌥⌘)
+        // MARK: - 2. Display Moving (Control + Command, without Option or Shift)
         if UserDefaults.standard.bool(forKey: "enableDisplayMove"), !isShift {
-            let isDisplayMoveModifiers =
-            (isControl && isCommand && !isOption) || // ⌃⌘ (3 keys)
-            (isOption && isCommand && !isControl) ||  // ⌥⌘ (3 keys)
-            (isControl && isOption && isCommand)      // ⌃⌥⌘ (4 keys)
+            let isDisplayMoveModifiers = isControl && isCommand && !isOption
             
             if isDisplayMoveModifiers {
                 let direction: Direction?
